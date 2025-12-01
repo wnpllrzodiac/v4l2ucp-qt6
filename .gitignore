@@ -1,0 +1,7 @@
+Makefile
+*.o
+moc_*
+v4l2ucp-qt6
+*.swp
+build
+build__
